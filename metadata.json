@@ -1,0 +1,6 @@
+{
+  "name": "Poly Drift 3D",
+  "description": "Arcade 3D racing game featuring low-poly cars, drift physics, nitro boosts, and custom track environments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
